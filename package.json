@@ -1,0 +1,59 @@
+{
+  "name": "dsh-page-memory",
+  "version": "0.4.0",
+  "description": "Per-tab memory for DSH Web: keep the active main panel, collapsed sidebar and conversation reading position across a full page reload.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "browser",
+    "session-storage",
+    "layout",
+    "workbench"
+  ],
+  "homepage": "https://github.com/Edison-A-N/dsh-page-memory#readme",
+  "bugs": {
+    "url": "https://github.com/Edison-A-N/dsh-page-memory/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Edison-A-N/dsh-page-memory.git"
+  },
+  "license": "MIT",
+  "author": "Edison-A-N",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check index.js && node --check lib/client.js"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# dsh-page-memory bundle patch: mount the browser-side main-panel memory.
+#
+# Applied when this bundle appears in a profile's dsh.profile.bundles list.
+# The Host half is an inert module; the browser half is discovered through
+# package.json's dsh.client declaration and exports["./client"].
+
+- insert:
+    - id: dsh-page-memory
+      name: 'dsh-page-memory'
