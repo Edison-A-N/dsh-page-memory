@@ -8,7 +8,9 @@ After a full page reload, DSH Web forgets where you were: the main panel you had
 
 ## Install
 
-Requires DSH 0.3.0-rc.4.
+Requires DSH `>=0.3.0-rc.4 <0.5.0-0` (the 0.3.x line from 0.3.0-rc.4 and the whole 0.4 series, including 0.4 prereleases; not 0.5).
+
+0.4 support is based on a static review of the DSH 0.4.0-alpha.1 source. On the first upgrade to 0.4.0-alpha.1, please verify in a real browser that a full reload restores the main panel, the collapsed sidebar and the reading position in a long conversation.
 
 ```bash
 dsh plugin --profile <profile> add github:Edison-A-N/dsh-page-memory

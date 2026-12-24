@@ -1,6 +1,6 @@
 {
   "name": "dsh-page-memory",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Per-tab memory for DSH Web: keep the active main panel, collapsed sidebar and conversation reading position across a full page reload.",
   "keywords": [
     "dsh",
@@ -41,7 +41,7 @@
   },
   "engines": {
     "node": ">=22",
-    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+    "dsh": ">=0.3.0-rc.4 <0.5.0-0"
   },
   "dsh": {
     "bundle": {
